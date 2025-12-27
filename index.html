@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NEET 2026 Notes</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f8ff;
+      text-align: center;
+    }
+
+    /* COMBO OFFER BADGE (LEFT TOP) */
+    .combo-badge {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      background: linear-gradient(135deg,#ff9800,#ff5722);
+      color: white;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 14px;
+      line-height: 1.5;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      z-index: 9999;
+      text-align: center;
+      animation: pulse 2s infinite;
+    }
+
+    .combo-badge span {
+      background: white;
+      color: #e53935;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    header {
+      background: #0b5ed7;
+      color: white;
+      padding: 20px;
+    }
+
+    .roadmap img {
+      width: 100%;
+      height: 320px;
+      object-fit: contain;
+      background: white;
+    }
+
+    .notes-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      margin: 40px 0;
+    }
+
+    .note-card {
+      background: white;
+      width: 320px;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+
+    .note-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .note-card h2 {
+      color: #0b5ed7;
+      margin: 12px 0 6px;
+    }
+
+    .price del {
+      color: gray;
+    }
+
+    .price strong {
+      color: green;
+      font-size: 22px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 22px;
+      border: none;
+      background: #0b5ed7;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #084298;
+    }
+
+    footer {
+      background: #0b5ed7;
+      color: white;
+      padding: 18px 10px;
+      margin-top: 30px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- COMBO OFFER -->
+  <div class="combo-badge">
+    🔥 COMBO OFFER <br>
+    <b>Phy + Chem + Bio</b><br>
+    💰 <span>₹69 ONLY</span>
+  </div>
+
+  <header>
+    <h1>NEET 2026 Verified Notes</h1>
+    <p>Physics • Chemistry • Biology</p>
+  </header>
+
+  <!-- ROADMAP -->
+  <section class="roadmap">
+    <img src="roadmap.jpg" alt="NEET Roadmap">
+  </section>
+
+  <!-- NOTES -->
+  <section class="notes-container">
+
+    <div class="note-card">
+      <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb" alt="Physics">
+      <h2>Physics Notes</h2>
+      <p>Concept based & exam focused</p>
+      <p class="price"><del>₹99</del> <strong>₹29</strong></p>
+      <button onclick="buyNow()">Buy</button>
+    </div>
+
+    <div class="note-card">
+      <img src="https://images.unsplash.com/photo-1602052577122-f73b9710adba" alt="Chemistry">
+      <h2>Chemistry Notes</h2>
+      <p>Organic, Inorganic & Physical</p>
+      <p class="price"><del>₹99</del> <strong>₹29</strong></p>
+      <button onclick="buyNow()">Buy</button>
+    </div>
+
+    <div class="note-card">
+      <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc" alt="Biology">
+      <h2>Biology Notes</h2>
+      <p>NCERT based with diagrams</p>
+      <p class="price"><del>₹99</del> <strong>₹29</strong></p>
+      <button onclick="buyNow()">Buy</button>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 NEET Notes Platform</p>
+    <p>These notes are prepared by experienced experts for NEET aspirants.</p>
+    <p>Support: <b>9301669198</b></p>
+  </footer>
+
+  <!-- UPDATED BUY MESSAGE -->
+  <script>
+    function buyNow() {
+      alert(
+        "Please complete the payment first and send the payment screenshot on this WhatsApp number. After verification, you will receive the notes. (WhatsApp: 9301669198)"
+      );
+    }
+  </script>
+
+</body>
+</html>
